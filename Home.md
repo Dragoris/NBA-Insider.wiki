@@ -6,5 +6,7 @@ Feel free to add and pages with information you would like to share with the tea
 
 # Rules
 1. No Dying
-2. Try to keep commits small
+2. Keep commits small
 3. Work in **_your branch_** and use pull requests to merge into **main** branch
+4. 1 approval is required for pull requests
+5. Have fun
