@@ -12,3 +12,6 @@ https://httpd.apache.org/docs/current/install.html
 
 ### Git commit docs
 https://git-scm.com/docs/git-commit
+
+### Java 16 install for linux
+https://www.linuxuprising.com/2021/03/how-to-install-oracle-java-16-on-debian.html
