@@ -18,8 +18,8 @@ Write your useful commands for git hub here:
 `git branch`
 * create branch
 `git branch <branch name>`
-* switch working branch
-`git checkout <branch name>`
+* switch working branch with (-b); you switch to the newly created branch
+`git checkout -b <branch name>`
 
 ### Reset stuff
 * hard rebase to delete all changes
