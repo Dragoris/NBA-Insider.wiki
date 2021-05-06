@@ -20,7 +20,10 @@ Write your useful commands for git hub here:
 `git branch <branch name>`
 * switch working branch with (-b) you switch to the newly created branch
 `git checkout -b <branch name>`
+delete 
 
 ### Reset stuff
 * hard rebase to delete all changes
 `git reset --hard`
+Stack overflow help on undo:
+https://stackoverflow.com/questions/927358/how-do-i-undo-the-most-recent-local-commits-in-git
