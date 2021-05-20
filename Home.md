@@ -4,6 +4,9 @@ Since this is our first project together I thought the wiki would be better used
 
 Feel free to add and pages with information you would like to share with the team.
 
+To run the project Navigate to the root directory `nba-insider/`
+`./mvnw spring-boot:run`
+
 # Rules
 1. No Dying
 2. Keep commits small
