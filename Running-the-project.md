@@ -1,0 +1,12 @@
+
+
+
+Find "ghost" servers PID to kill them!
+
+`netstat -ano | findstr :8080`
+
+windows powershell
+`taskkill /pid <pid number>`
+
+linux 
+`pkill <pid>`
