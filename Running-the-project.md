@@ -12,4 +12,5 @@ windows powershell
 `taskkill /pid <pid number>`
 
 linux 
+`netstat -ano | grep :8080`
 `pkill <pid>`
