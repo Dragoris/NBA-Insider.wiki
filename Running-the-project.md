@@ -1,7 +1,7 @@
 To run the project Navigate to the root directory 
 
 `cd nba-insider/`
-
+&
 `./mvnw spring-boot:run`
 
 Find "ghost" servers PID to kill them!
