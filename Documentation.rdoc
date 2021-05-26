@@ -1,0 +1,25 @@
+
+/nba, GET
+response:
+
+`{
+  GSW: {
+    Logo: "GSW",
+    StephenCurry: {
+      "Name": "Stephen Curry",
+      "No": 18,
+      "Pos": "PG",
+      "Salary": "$12,112,359.00",
+      "Age": 28,
+      "FG": 0.467,
+      "TRB": 4.2,
+      "AST": 5.9,
+      "STL": 1.8,
+      "BLK": 0.2,
+      "PTS": 24.2,
+      "VORP": 2.3,
+      "Pic": "curryst01"
+    }
+  },
+  LAC: {...}
+}`
