@@ -39,3 +39,8 @@ delete
 `git reset --hard`
 Stack overflow help on undo:
 https://stackoverflow.com/questions/927358/how-do-i-undo-the-most-recent-local-commits-in-git
+
+### git pull remote branch to local
+`git pull` to update to remote tip
+`git branch -a` Show all remote branches
+`git checkout -t <path to remote branch>`
