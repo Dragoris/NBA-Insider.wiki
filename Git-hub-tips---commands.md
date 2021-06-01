@@ -19,7 +19,7 @@ Write your useful commands for git hub here:
 * pull request if working on a different branch
 `git request-pull <branch name> <master branch>`
 * amend previous commit
-git commit --amend
+`git commit --amend`
 * Stash the changes in a dirty working directory away
 `git stash`
 * Add in the last stashed changes
