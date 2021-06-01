@@ -27,14 +27,23 @@ git commit --amend
 `git stash pop` `git stash pop <commit id>`
 ### Branch stuff
 * show branch list and current branch
+
 `git branch`
+
 * create branch
+
 `git branch <branch name>`
+
 * switch working branch with (-b) you switch to the newly created branch
+
 `git checkout -b <branch name>`
+
 delete local branch
+
 `git branch -D <local branch name>`
+
 delete remote branch
+
 `git push origin --delete <remote branch name>`
 
 ### Reset stuff
