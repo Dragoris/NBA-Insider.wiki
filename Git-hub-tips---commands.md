@@ -32,7 +32,10 @@ git commit --amend
 `git branch <branch name>`
 * switch working branch with (-b) you switch to the newly created branch
 `git checkout -b <branch name>`
-delete 
+delete local branch
+`git branch -D <local branch name>`
+delete remote branch
+`git push origin --delete <remote branch name>`
 
 ### Reset stuff
 * hard rebase to delete all changes
