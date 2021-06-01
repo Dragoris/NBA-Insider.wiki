@@ -38,11 +38,11 @@ git commit --amend
 
 `git checkout -b <branch name>`
 
-delete local branch
+* delete local branch
 
 `git branch -D <local branch name>`
 
-delete remote branch
+* delete remote branch
 
 `git push origin --delete <remote branch name>`
 
