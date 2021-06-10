@@ -31,3 +31,5 @@ CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 * run the docker image in the background
 
 `docker run -d -p 8080:8080 nba`
+
+https://docs.docker.com/engine/reference/builder/
