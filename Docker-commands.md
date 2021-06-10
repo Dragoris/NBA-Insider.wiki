@@ -25,6 +25,7 @@ CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 `docker build -t nba`
 
 * run the docker image
+
 `docker run --publish 8080:8080 nba`
 
 * run the docker image in the background
