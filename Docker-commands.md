@@ -26,10 +26,10 @@ CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 
 * run the docker image
 
-`docker run --publish 8080:8080 nba`
+`docker run --name spring-server --publish 8080:8080 nba`
 
 * run the docker image in the background
 
-`docker run -d -p 8080:8080 nba`
+`docker run --name spring-server -d -p 8080:8080 nba`
 
 https://docs.docker.com/engine/reference/builder/
