@@ -1,14 +1,11 @@
 ### list images
-
-`docker images -a`
+```docker images -a```
 
 ### remove images
-
-`docker rmi <image name>`
+```docker rmi <image name>```
 
 ### delete "dangling" images (<none>)
-
-`docker image prune`
+```docker image prune```
 
 # Steps to create an image out of our NBA app
 * cd to root of porject directory (i.e. nba-insider/)
@@ -21,15 +18,15 @@ WORKDIR /usr/src/nba-insider
 CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 ```
 * build the docker image
-
-`docker build -t nba`
+```docker build -t nba```
 
 * run the docker image
-
-`docker run --name spring-server --publish 8080:8080 nba`
+```docker run --name spring-server --publish 8080:8080 nba```
 
 * run the docker image in the background
-
-`docker run --name spring-server -d -p 8080:8080 nba`
+```docker run --name spring-server -d -p 8080:8080 nba```
 
 https://docs.docker.com/engine/reference/builder/
+
+*Build test image
+```docker build -t nba```
