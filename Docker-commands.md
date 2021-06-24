@@ -33,4 +33,4 @@ https://docs.docker.com/engine/reference/builder/
 
 * Build test image
 
-```docker build -t nba```
+```docker build -t nba .```
