@@ -19,7 +19,7 @@ or
 ```docker ps```
 
 ### run containers
-```docker run --name <containers-name> <image-name-to-run-from>```
+```docker run --name <container-name> <image-name-to-run-from>```
 
 ex.
 
