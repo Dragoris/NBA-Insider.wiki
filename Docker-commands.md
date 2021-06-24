@@ -1,4 +1,4 @@
-## images
+# Images
 ### list images
 ```docker images -a```
 
@@ -7,7 +7,7 @@
 
 ### delete "dangling" images (<none>)
 ```docker image prune```
-## containers
+# Containers
 ### List all containers
 
 ```docker container list -a```
@@ -15,8 +15,8 @@
 ### list running containers
 
 ```docker container list```
+or
 ```docker ps```
-## build containers from images
 # Steps to create an image out of our NBA app
 * cd to root of porject directory (i.e. nba-insider/)
 * Create dockerfile in root of project directory (where mvnw is)
