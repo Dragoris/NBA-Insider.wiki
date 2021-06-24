@@ -3,7 +3,7 @@
 ```docker images -a```
 
 ### remove images
-```docker rmi <image name>```
+```docker rmi <image-name>```
 
 ### delete "dangling" images (<none>)
 ```docker image prune```
@@ -17,8 +17,25 @@
 ```docker container list```
 or
 ```docker ps```
+
+### run containers
+```docker run --name <containers-name> <image-name-to-run-from>```
+
+ex.
+
+```docker run nba```
+
+This creates a running container with a random name from the image "nba"
+
+```docker run --name nba-app --publish 8080:8080 nba```
+
+This creates a running container named "nba-app" that allows the image to use port 8080, also the last argument is the source image
+
+### To run it in the background use the -d option
+```docker run --name nba-app -d -p 8080:8080 nba```
+
 # Steps to create an image out of our NBA app
-* cd to root of porject directory (i.e. nba-insider/)
+* cd to root of porject directory (ex. nba-insider/)
 * Create dockerfile in root of project directory (where mvnw is)
 ```
 jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat dockerfile
