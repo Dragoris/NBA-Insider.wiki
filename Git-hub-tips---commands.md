@@ -1,6 +1,8 @@
 Write your useful commands for git hub here:
 
 * check status of tracked files
+**TIP** use `git pull` to make sure you have the latest code before you go believing that git status is not lying to you.
+
 `git status`
 
 ### commit stuff
