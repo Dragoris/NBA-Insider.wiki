@@ -59,3 +59,7 @@ https://stackoverflow.com/questions/927358/how-do-i-undo-the-most-recent-local-c
 `git pull` to update to remote tip
 `git branch -a` Show all remote branches
 `git checkout -t <path to remote branch>`
+
+### Merge stuff
+* abort a merge
+`git merge --abort` (use this if you don't care about the local changes and just git a 'git pull' and have new changes in the remote branch)
