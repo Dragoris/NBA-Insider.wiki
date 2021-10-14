@@ -34,3 +34,27 @@ mysql> select * from db.dummy
 
 mysql> 
 ```
+
+To connect to the mysql server in bash cmd line:
+```
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ docker container list
+CONTAINER ID   IMAGE                 COMMAND                  CREATED       STATUS          PORTS                                                  NAMES
+8591db102794   mysql:8.0.23          "docker-entrypoint.s…"   2 weeks ago   Up 28 minutes   0.0.0.0:3306->3306/tcp, :::3306->3306/tcp, 33060/tcp   nba-insider_db_1
+e74c28c50f4d   nba-insider_backend   "java -jar target/de…"   2 weeks ago   Up 28 minutes   0.0.0.0:8080->8080/tcp, :::8080->8080/tcp              nba-insider_backend_1
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ docker exec -it 8591db102794 bash -l
+root@8591db102794:/# 
+root@8591db102794:/# 
+root@8591db102794:/# 
+root@8591db102794:/# 
+root@8591db102794:/# ls
+bin   dev			  entrypoint.sh  home  lib64  mnt  proc  run   srv  tmp  var
+boot  docker-entrypoint-initdb.d  etc		 lib   media  opt  root  sbin  sys  usr
+root@8591db102794:/# pwd
+/
+root@8591db102794:/# vi docker-entrypoint-initdb.d/
+bash: vi: command not found
+root@8591db102794:/# cat docker-entrypoint-initdb.d/
+cat: docker-entrypoint-initdb.d/: Is a directory
+root@8591db102794:/# ls docker-entrypoint-initdb.d/
+root@8591db102794:/# 
+```
