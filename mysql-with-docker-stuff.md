@@ -58,3 +58,6 @@ cat: docker-entrypoint-initdb.d/: Is a directory
 root@8591db102794:/# ls docker-entrypoint-initdb.d/
 root@8591db102794:/# 
 ```
+Add a .sql schema file in docker-entrypoint-initdb.d/ within the container
+
+Idea: create the scheme within the springboot project. Use docker compose config file to copy this file into the mysql container.
