@@ -12,6 +12,9 @@
 
 ```docker container list -a```
 
+### delete container
+`docker container rm <container_name>`
+
 ### list running containers
 
 ```docker container list```
