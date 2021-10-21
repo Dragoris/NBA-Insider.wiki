@@ -16,7 +16,8 @@ Noticed docker didn't start with an error that it was missing the WSL update pac
 > Click the hyperlink 'WSL2 Linux kernel update package for x64 machines'
 > Install the update
 
-* Do step 5 in an admin powershell session
+* Do step 5 as administrator
+> (right click powershell to run as administrator)
 
 * Do Step 6
 > Click on the hyperlink 'Ubuntu 18.04 LTS'
