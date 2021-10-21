@@ -31,5 +31,23 @@ https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux
 
 Reboot your machine
 
-Try to start docker again
+Try to start docker again. Work?
 
+Next you'll want to create a docker file in the nba project.
+Below is an example from my machine. 
+(Make sure to create this docker file in the base of the project's directory)
+```
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ ls
+dockerfile  mvnw  mvnw.cmd  pom.xml  src  target
+
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat dockerfile 
+FROM openjdk:16 as base
+COPY . /usr/src/nba-insider
+WORKDIR /usr/src/nba-insider
+
+FROM base as test
+CMD ["./mvnw", "test"]
+
+FROM base as prod
+CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
+```
