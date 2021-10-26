@@ -37,8 +37,8 @@ This creates a running container named "nba-app" that allows the image to use po
 ### To run it in the background use the -d option
 ```docker run --name nba-app -d -p 8080:8080 nba```
 
-# Steps to create an image out of our NBA app
-* cd to root of porject directory (ex. nba-insider/)
+# Steps to create an image
+* cd to root of project directory (ex. nba-insider/)
 * Create dockerfile in root of project directory (where mvnw is)
 ```
 jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat dockerfile
