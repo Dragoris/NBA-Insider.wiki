@@ -51,3 +51,6 @@ CMD ["./mvnw", "test"]
 FROM base as prod
 CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 ```
+
+### Do you have a .jar file?
+/nba-insider/
