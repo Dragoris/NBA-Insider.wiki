@@ -4,6 +4,9 @@ To run the project Navigate to the root directory
 &
 `./mvnw spring-boot:run`
 
+### Build the project
+`./mvnw build`
+
 Find "ghost" servers PID to kill them!
 
 `netstat -ano | findstr :8080`
