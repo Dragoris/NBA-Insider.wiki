@@ -94,7 +94,7 @@ The config files specify the images we will run and with what parameters. Now we
 
 ### 1. create and run the database image
 
-`docker run --name mysql -e MYSQL_ROOT_PASSWORD=KickAss1 -p 3360:3360 mysql:8.0.23`
+`docker run --name mysql -e MYSQL_ROOT_PASSWORD=password123 -p 3360:3360 mysql:8.0.23`
 
 ### 2. package the project
 
