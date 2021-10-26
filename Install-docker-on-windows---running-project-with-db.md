@@ -35,6 +35,7 @@ Try to start docker again. Work?
 Yay! You now have docker working on a windows machine after some slight windows fuckery.
 
 ### Switch to docker branch
+**Technically, I think we could replace all of the steps below with "docker compose up". Thing is right now we need to package the project in a jar file with maven (mvnw). For now we gotta package the project. To package the project you need to run the db...etc.**
 ```
 jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ git branch -a
 * docker
@@ -91,11 +92,11 @@ networks:
 
 The config files specify the images we will run and with what parameters. Now we have to create these images with the same names. First we must take care of the **dependencies** first.
 
-### 1. create the data base image
+### 1. create and run the database image
 
-### 2. run the database image
+`docker run --name mysql -e MYSQL_ROOT_PASSWORD=KickAss1 -p 3360:3360 mysql:8.0.23`
 
-### 3. package the project
+### 2. package the project
 
-### 4. create the nba docker image
+### 3. create the nba docker image
 
