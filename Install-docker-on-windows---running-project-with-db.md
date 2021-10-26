@@ -9,7 +9,7 @@ https://docs.docker.com/desktop/windows/install/#install-docker-desktop-on-windo
 
 **Yay! Congrats!** 
 
-### Troubleshooting
+### Troubleshooting for install
 Noticed docker didn't start with an error that it was missing the WSL update package
 
 * Started from Step 4 of this guide
@@ -32,13 +32,28 @@ https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux
 Reboot your machine
 
 Try to start docker again. Work?
+Yay! You now have docker working on a windows machine after some slight windows fuckery.
 
-Next you'll want to create a docker file in the nba project.
-Below is an example from my machine. 
-(Make sure to create this docker file in the base of the project's directory)
+### Switch to docker branch
 ```
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ git branch -a
+* docker
+  main
+  mysql
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/adams-tree
+  remotes/origin/adams-tree-too
+  remotes/origin/docker
+  remotes/origin/main
+  remotes/origin/mock-data
+  remotes/origin/mysql
+
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ git checkout docker
+Switched to branch 'docker'
+Your branch is up to date with 'origin/docker'.
+
 jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ ls
-dockerfile  mvnw  mvnw.cmd  pom.xml  src  target
+docker-compose.yml  dockerfile  mvnw  mvnw.cmd  pom.xml  src  target
 
 jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat dockerfile 
 FROM openjdk:16 as base
@@ -50,7 +65,37 @@ CMD ["./mvnw", "test"]
 
 FROM base as prod
 CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
+
+jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat docker-compose.yml 
+services:
+        web:
+                image: nba
+                ports:
+                        - "8080:8080"
+                networks:
+                        - nbaNetwork
+                depends_on:
+                        - mysqldb
+
+        mysqldb:
+                image: mysql
+                networks:
+                        - nbaNetwork
+                environment:
+                        - MYSQL_ROOT_PASSWORD=KickAss1
+                        - MYSQL_DATABASE=nbadb
+
+networks:
+        nbaNetwork:
 ```
 
-### Do you have a .jar file?
-/nba-insider/
+The config files specify the images we will run and with what parameters. Now we have to create these images with the same names. First we must take care of the **dependencies** first.
+
+### 1. create the data base image
+
+### 2. run the database image
+
+### 3. package the project
+
+### 4. create the nba docker image
+
