@@ -100,6 +100,7 @@ The config files specify the images we will run and with what parameters. Now we
 
 `./mnvw verify`
 
+NOTE: Don't do step 3 yet... don't want to instances of the db running. Step 1 is just to make the jar file. We need to stop that image, and then we can run docker compose.
 ### 3. Run docker compose!
 `docker compose up`
 
