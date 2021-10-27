@@ -101,6 +101,9 @@ The config files specify the images we will run and with what parameters. Now we
 `./mnvw package`
 
 ### 3. Run docker compose!
+`docker compose up`
+
+**Use ctrl-c to quit**
 If this doesn't work then I think it's because we have images running that are using the same name. Gotta do some housekeeping before we have fun.
 
 
