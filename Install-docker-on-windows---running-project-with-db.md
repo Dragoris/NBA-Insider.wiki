@@ -83,8 +83,8 @@ services:
                 networks:
                         - nbaNetwork
                 environment:
-                        - MYSQL_ROOT_PASSWORD=KickAss1
-                        - MYSQL_DATABASE=nbadb
+                        - MYSQL_ROOT_PASSWORD=password
+                        - MYSQL_DATABASE=db
 
 networks:
         nbaNetwork:
@@ -94,9 +94,14 @@ The config files specify the images we will run and with what parameters. Now we
 
 ### 1. create and run the database image
 
-`docker run --name mysql -e MYSQL_ROOT_PASSWORD=password123 -p 3360:3360 mysql:8.0.23`
+`docker run --name mysql -e MYSQL_ROOT_PASSWORD=password -p 3360:3360 mysql:8.0.23`
 
 ### 2. package the project
 
-### 3. create the nba docker image
+`./mnvw package`
+
+### 3. Run docker compose!
+If this doesn't work then I think it's because we have images running that are using the same name. Gotta do some housekeeping before we have fun.
+
+
 
