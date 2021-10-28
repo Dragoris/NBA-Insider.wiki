@@ -98,7 +98,9 @@ The config files specify the images we will run and with what parameters. Now we
 
 ### 2. package the project
 
-`./mnvw verify`
+`./mnvw verify` -- to check if it builds correctly
+
+`./mvnw package` -- to make the jar
 
 NOTE: Don't do step 3 yet... don't want to instances of the db running. Step 1 is just to make the jar file. We need to stop that image, and then we can run docker compose.
 ### 3. Run docker compose!
@@ -106,6 +108,4 @@ NOTE: Don't do step 3 yet... don't want to instances of the db running. Step 1 i
 
 **Use ctrl-c to quit**
 If this doesn't work then I think it's because we have images running that are using the same name. Gotta do some housekeeping before we have fun.
-
-
 
