@@ -89,7 +89,7 @@ The config files specify the images we will run and with what parameters. Now we
 
 ### 2. package the project
 
-`./mnvw verify` -- to check if it builds correctly
+`./mvnw verify` -- to check if it builds correctly
 
 `./mvnw package` -- to make the jar
 
