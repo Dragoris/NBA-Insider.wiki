@@ -2,7 +2,8 @@
 /nba, GET
 response:
 
-`{
+`
+{
   "GSW": {
         "players": {
             "Alen,Smailagic": {
@@ -35,4 +36,5 @@ response:
         }
   },
   LAC: {...}
-}`
+}
+`
