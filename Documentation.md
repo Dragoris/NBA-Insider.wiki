@@ -2,7 +2,7 @@
 /nba, GET
 response:
 
-`
+```
 {
   "GSW": {
         "players": {
@@ -37,10 +37,15 @@ response:
   },
   LAC: {...}
 }
-`
+```
+
+
 ![NBA insider db diagram](https://imgur.com/a/eQ7XjNM)
 https://dbdiagram.io/d
-`//// -- LEVEL 1
+
+
+```
+//// -- LEVEL 1
 //// -- Tables and References
 
 // Creating tables
@@ -82,4 +87,4 @@ Table trades as T {
   id varchar 
 }
 Ref: players.team_id > teams.id
-`
+```
