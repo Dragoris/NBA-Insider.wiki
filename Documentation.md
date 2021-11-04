@@ -40,7 +40,7 @@ response:
 ```
 
 
-![NBA insider db diagram](https://imgur.com/tZA9mLW)
+![NBA insider db diagram](https://i.imgur.com/tZA9mLW.png)
 
 https://dbdiagram.io/d
 
