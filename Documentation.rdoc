@@ -3,23 +3,36 @@
 response:
 
 `{
-  GSW: {
-    Logo: "GSW",
-    StephenCurry: {
-      "Name": "Stephen Curry",
-      "No": 18,
-      "Pos": "PG",
-      "Salary": "$12,112,359.00",
-      "Age": 28,
-      "FG": 0.467,
-      "TRB": 4.2,
-      "AST": 5.9,
-      "STL": 1.8,
-      "BLK": 0.2,
-      "PTS": 24.2,
-      "VORP": 2.3,
-      "Pic": "curryst01"
-    }
+  "GSW": {
+        "players": {
+            "Alen,Smailagic": {
+                "age": 20.0, 
+                "ast_per_g": 0.3, 
+                "blk_per_g": 0.3, 
+                "fg3_pct": 0.4, 
+                "fg_pct": 0.407, 
+                "ft_pct": 0.333, 
+                "height": "6-10", 
+                "mp_per_g": 5.6, 
+                "per": 8.9, 
+                "picture": "https://www.basketball-reference.com/req/202106291/images/players/smailal01.jpg", 
+                "player": "Alen Smailagic", 
+                "pos": "PF", 
+                "pts_per_g": 1.9, 
+                "salary": "$1,517,981", 
+                "stl_per_g": 0.2, 
+                "tov_per_g": 0.3, 
+                "trb_per_g": 1.1, 
+                "ts_pct": 0.472, 
+                "vorp": -0.1, 
+                "weight": 215.0, 
+                "ws": 0.0
+            }, 
+       },
+       "teamData": {
+            "logo": "https://d2p3bygnnzw9w3.cloudfront.net/req/202109021/tlogo/bbr/GSW-2021.png", 
+            "name": "GSW"
+        }
   },
   LAC: {...}
 }`
