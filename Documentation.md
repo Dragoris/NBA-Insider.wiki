@@ -38,3 +38,48 @@ response:
   LAC: {...}
 }
 `
+![NBA insider db diagram](https://imgur.com/a/eQ7XjNM)
+https://dbdiagram.io/d
+`//// -- LEVEL 1
+//// -- Tables and References
+
+// Creating tables
+Table teams as T {
+  id int [pk, increment] // auto-increment
+  team_name_abv varchar
+  logo varchar
+  team_name varchar
+}
+
+Table players as P {
+  id int [pk, increment]
+  team_id int
+  name varchar
+  age float
+  ast_per_g float
+  blk_per_g float
+  fg3_pct float
+  fg_pct float
+  ft_pct float
+  height float
+  mp_per_g float
+  per float
+  picture varchar
+  player varchar
+  pos varchar
+  pts_per_g float
+  salary varchar
+  stl_per_g float
+  tov_per_g float
+  trb_per_g float
+  ts_pct float
+  vorp float
+  weight float
+  ws float
+}
+
+Table trades as T {
+  id varchar 
+}
+Ref: players.team_id > teams.id
+`
