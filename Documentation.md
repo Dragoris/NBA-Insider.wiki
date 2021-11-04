@@ -41,6 +41,7 @@ response:
 
 
 ![NBA insider db diagram](https://imgur.com/a/eQ7XjNM)
+
 https://dbdiagram.io/d
 
 
