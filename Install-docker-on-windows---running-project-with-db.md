@@ -57,6 +57,7 @@ CMD ["./mvnw", "test"]
 
 FROM base as prod
 CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
+```
 
 ### 1. create and run the database image
 
