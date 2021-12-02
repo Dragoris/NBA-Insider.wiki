@@ -58,34 +58,12 @@ CMD ["./mvnw", "test"]
 FROM base as prod
 CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 
-jason@ubuntu-vm:~/git/NBA-Insider/nba-insider$ cat docker-compose.yml 
-services:
-        web:
-                image: nba
-                ports:
-                        - "8080:8080"
-                networks:
-                        - nbaNetwork
-                depends_on:
-                        - mysqldb
-
-        mysqldb:
-                image: mysql
-                networks:
-                        - nbaNetwork
-                environment:
-                        - MYSQL_ROOT_PASSWORD=password
-                        - MYSQL_DATABASE=db
-
-networks:
-        nbaNetwork:
-```
-
-The config files specify the images we will run and with what parameters. Now we have to create these images with the same names. First we must take care of the **dependencies** first.
-
 ### 1. create and run the database image
 
 `docker run --name mysql -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=db -p 3306:3306 mysql:8.0.23`
+
+-------------------------------------------------
+Below is for if you want to run the nba-insider app in docker. 
 
 ### 2. package the project
 
@@ -93,10 +71,12 @@ The config files specify the images we will run and with what parameters. Now we
 
 `./mvnw package` -- to make the jar
 
-NOTE: Don't do step 3 yet... don't want to instances of the db running. Step 1 is just to make the jar file. We need to stop that image, and then we can run docker compose.
-### 3. Run docker compose!
-`docker compose up`
+NOTE: Please ensure that the 'mysql' container created in step 1 above is running when you run the mvnw commands.
 
-**Use ctrl-c to quit**
-If this doesn't work then I think it's because we have images running that are using the same name. Gotta do some housekeeping before we have fun.
+### 3. create the nba-insider image
 
+`docker build -t nba`
+
+NOTE: be in the same directory as dockerfile
+
+`
