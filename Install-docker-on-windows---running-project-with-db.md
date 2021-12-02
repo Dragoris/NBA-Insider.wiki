@@ -64,7 +64,7 @@ CMD ["java", "-jar", "target/demo-0.0.1-SNAPSHOT.jar"]
 `docker run --name mysql -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=db -p 3306:3306 mysql:8.0.23`
 
 -------------------------------------------------
-Below is for if you want to run the nba-insider app in docker. 
+Stop! Below is for if you want to run the nba-insider app in docker. You can run your nba-insider app on your own and use the "dockerized" db. Just make sure that your application.properties is pointing to the name of the db container you created.
 
 ### 2. package the project
 
