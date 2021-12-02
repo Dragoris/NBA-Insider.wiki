@@ -79,4 +79,6 @@ NOTE: Please ensure that the 'mysql' container created in step 1 above is runnin
 
 NOTE: be in the same directory as dockerfile
 
-`
+### 4. run the nba-insider app
+
+`docker run --name nba -d -p 8080:8080 nba`
